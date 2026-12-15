@@ -1,4 +1,7 @@
-package library;
+package library.repository;
+
+import library.model.Loan;
+import library.model.Member;
 
 import java.util.List;
 

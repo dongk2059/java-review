@@ -1,4 +1,4 @@
-package library;
+package library.model;
 
 public enum Category {
     PROGRAMMING("Lập trình"),

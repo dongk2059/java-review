@@ -1,4 +1,4 @@
-package library;
+package library.model;
 
 public abstract class Member {
     private static int nextId = 1;

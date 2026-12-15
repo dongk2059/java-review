@@ -1,4 +1,8 @@
-package library;
+package library.repository;
+
+import library.exception.NotFoundException;
+import library.model.Loan;
+import library.model.Member;
 
 import java.util.*;
 

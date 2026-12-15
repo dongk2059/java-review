@@ -1,4 +1,6 @@
-package library;
+package library.repository;
+
+import library.model.Book;
 
 import java.util.List;
 

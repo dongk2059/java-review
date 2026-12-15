@@ -1,6 +1,6 @@
-package library;
+package library.model;
 
-public class Teacher extends Member{
+public class Teacher extends Member {
     public Teacher(String name, String phone) {
         super(name, phone);
     }

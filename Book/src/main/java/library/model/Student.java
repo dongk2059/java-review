@@ -1,4 +1,4 @@
-package library;
+package library.model;
 
 public class Student extends Member {
     public Student(String name, String phone) {

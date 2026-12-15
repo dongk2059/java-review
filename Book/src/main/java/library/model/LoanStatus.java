@@ -1,4 +1,4 @@
-package library;
+package library.model;
 
 public enum LoanStatus {
     BORROWING("Đang mượn"),
